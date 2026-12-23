@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Painel da reforma tributária</title>
+<meta name="description" content="Normas, notas técnicas e manuais oficiais da reforma tributária do consumo (IBS, CBS e Imposto Seletivo), com busca, leitura e PDF.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<script>try{const m=localStorage.getItem('prt-modo');if(m==='light'||m==='dark')document.documentElement.dataset.modo=m}catch{}</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131314);--ink:light-dark(#111112,#f3f3f2);--mut:light-dark(#66666b,#a3a3a8);--line:light-dark(#ececee,#29292c);--soft:light-dark(#f6f6f7,#1d1d1f);--fund:light-dark(#fff,#2e2e32);--lima:light-dark(#d3f85a,#c4e65a);--f:Geist,"Segoe UI",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}:root[data-modo=light]{color-scheme:light!important}:root[data-modo=dark]{color-scheme:dark!important}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f);overflow-x:clip}
+.w{padding-inline:max(20px,calc((100% - 1160px)/2))}
+a{color:inherit;text-underline-offset:3px}button,input,select{font:inherit;color:inherit}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+[hidden]{display:none!important}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:600;text-wrap:balance}h1{letter-spacing:-.025em}
+.topo{padding-block:18px 0}
+.topo .lin{display:flex;gap:16px 24px;align-items:center}
+.marca{font-weight:600;font-size:17px;letter-spacing:-.01em;text-decoration:none;line-height:1.2;flex:none}
+.busca{position:relative;flex:1;max-width:520px;margin-inline:auto}
+.busca input{width:100%;min-height:46px;border:0;border-radius:23px;padding:8px 18px 8px 46px;background:var(--soft)}
+.busca svg{position:absolute;left:16px;top:13px;color:var(--mut)}
+.lin nav{display:flex;gap:4px}.lin nav button{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:22px;background:none;cursor:pointer}.lin nav button:hover{background:var(--soft)}.lin nav a{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:22px;text-decoration:none;font-weight:500}.lin nav a:hover{background:var(--soft)}.lin nav a[aria-current]{background:var(--lima);color:#111112}
+.abs{display:flex;width:fit-content;max-width:100%;gap:4px;margin:26px auto 0;padding:5px;border-radius:27px;background:var(--soft)}
+.abs a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 22px;border-radius:22px;text-decoration:none;font-weight:500;line-height:1.2;color:var(--mut);transition:background .15s}
+.abs a:hover{color:var(--ink)}.abs a[aria-current]{background:light-dark(#111112,#f3f3f2);color:light-dark(#fff,#111112)}
+.sec{display:grid;grid-template-columns:236px minmax(0,1fr);gap:48px;margin-top:40px}
+.sub{position:sticky;top:20px;align-self:start;display:grid;gap:2px}
+.sub a{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 12px;border-radius:12px;text-decoration:none;font-size:15px;line-height:1.25;color:var(--mut);transition:background .15s}
+.sub a span{margin-left:auto;font-size:13px}.sub a:hover{background:var(--soft);color:var(--ink)}.sub a[aria-current]{background:var(--lima);color:#111112;font-weight:500}
+.linha{background:var(--soft);border-radius:22px;padding:26px 28px 28px;margin-bottom:44px}
+.linha h2{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.02em}.linha p{margin:8px 0 0;color:var(--mut);max-width:62ch}.linha p a{color:var(--ink)}
+.cal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:26px;font-size:14px;line-height:1.4}
+.cal div{position:relative;padding:26px 16px 0 0;color:var(--mut)}.cal div::before{content:"";position:absolute;top:7px;left:0;right:0;height:2px;background:light-dark(#dcdce0,#3a3a3e)}.cal div:last-child::before{right:60%}
+.cal div::after{content:"";position:absolute;top:2px;left:0;width:12px;height:12px;border-radius:50%;background:light-dark(#c4c4ca,#56565c)}.cal .on::after{top:-2px;width:20px;height:20px;background:var(--lima);box-shadow:inset 0 0 0 5px light-dark(#111112,#131314),0 0 0 2px light-dark(#111112,#c4e65a)}
+.cal b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+.cab{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end;justify-content:space-between}.cab h1{font-size:clamp(28px,3.6vw,40px)}.cab select{width:200px}.cab>div{flex:1 1 300px}.cab p{margin:6px 0 0;color:var(--mut);max-width:52ch}
+select{appearance:none;min-height:44px;border:0;border-radius:22px;background:var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23808086' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.500 4.500 4.500-4.500'/%3E%3C/svg%3E") no-repeat right 16px center;padding:8px 38px 8px 18px;max-width:100%;cursor:pointer}
+main{padding-bottom:72px;min-height:60vh}
+.grupo{margin-top:40px}.grupo h2{font-size:15px;color:var(--mut);font-weight:500;padding-bottom:6px;scroll-margin-top:24px}.grupo h2 small{font-size:13px;margin-left:6px}
+.doc{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:0 16px;align-items:start;padding:16px 14px;margin-inline:-14px;border-radius:18px;transition:background .15s}
+.doc:hover{background:var(--soft)}.doc+.doc{margin-top:2px}
+.ic{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--soft)}.doc:hover .ic{background:var(--lima);color:#111112}
+.doc h3{font-size:17px;letter-spacing:-.01em;line-height:1.3}.doc h3 a{text-decoration:none}.doc h3 a::after{content:"";position:absolute;inset:0;border-radius:18px}.doc h3 a:focus-visible{outline:0}.doc h3 a:focus-visible::after{outline:2px solid var(--ink)}
+.doc p{margin:3px 0 0;max-width:64ch;color:var(--mut);font-size:15px}.doc p.meta{font-size:14px;color:var(--ink);margin-top:6px}
+.meta{color:var(--mut);font-size:14px}
+.tag{display:inline-flex;align-items:center;gap:7px;margin-right:10px;font-weight:500}.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff7a2f}.tag.o::before{background:light-dark(#b9b9bf,#6a6a70)}.tag.j::before{background:var(--lima);box-shadow:0 0 0 1.5px var(--ink)}
+.bts{position:relative;z-index:1;display:flex;gap:4px}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;padding:8px 18px;border-radius:22px;border:0;background:var(--soft);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;cursor:pointer;white-space:nowrap;transition:background .15s}
+.b:hover{background:light-dark(#e9e9ec,#333337)}.b.p{background:light-dark(#111112,#f3f3f2);color:light-dark(#fff,#111112)}.b.p:hover{background:light-dark(#333336,#fff)}
+.b.i{padding:8px}.doc .b{background:none;padding-inline:12px}.doc .b:hover{background:var(--fund)}.b[aria-pressed=true] svg{fill:var(--lima)}
+.b:disabled{opacity:.6}
+.filtros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:36px 0 20px}
+.filtros label{font-size:14px;color:var(--mut)}.filtros select{display:block;width:100%;margin-top:6px;color:var(--ink);font-size:16px}
+.lt{position:sticky;top:0;z-index:3;background:var(--bg);padding-block:12px;margin-top:14px}
+.lt .lin{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.lt .lin>:first-child{margin-right:auto}
+.lh{padding-block:22px 6px}.lh h1{font-size:clamp(28px,4vw,44px)}.lh p{max-width:68ch;margin:10px 0 0}
+.nota{background:var(--soft);border-radius:16px;padding:14px 18px;font-size:15px}.nota.q{border-left:0;background:light-dark(#fff1e8,#33231a)}
+.abas{display:flex;width:fit-content;gap:4px;margin-top:24px;padding:4px;border-radius:26px;background:var(--soft)}
+.abas button{min-height:44px;border:0;background:none;padding:8px 20px;font-weight:500;border-radius:22px;cursor:pointer;color:var(--mut)}.abas button[aria-selected=true]{background:var(--fund);color:var(--ink);box-shadow:0 1px 3px #00000022}
+.ler{display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px;margin-top:28px}
+.lado{position:sticky;top:78px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;font-size:14px;padding:3px;scrollbar-width:thin}
+.lado form{display:flex;gap:6px;margin-bottom:8px}.lado input{width:100%;min-height:44px;font-size:16px;border:0;border-radius:22px;background:var(--soft);padding:6px 16px}
+.lado a{display:block;text-decoration:none;padding:7px 10px;border-radius:10px;line-height:1.35}.lado a:hover{background:var(--soft)}.lado a.n2{padding-left:22px;color:var(--mut)}.lado a.n3{padding-left:34px;color:var(--mut)}
+.lado output{display:block;min-height:22px;color:var(--mut);padding-left:10px}
+summary{cursor:pointer;font-weight:500;min-height:44px;padding:10px}
+.txt{font:var(--z,17px)/1.75 var(--f);max-width:68ch}
+.txt .bl{content-visibility:auto;contain-intrinsic-size:auto 1600px}
+.txt p{margin:0 0 .95em;overflow-wrap:break-word}.txt h2{font:600 1.1em/1.35 var(--f);margin:2.2em 0 .8em}.txt .art{font-weight:600}.txt s{color:var(--mut)}
+.txt p.al{padding-left:1.6em}.txt p.tb{font:14px/1.5 var(--f);border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px}
+mark,mark.on{background:#d3f85a;color:#111112;border-radius:3px}
+.pdf canvas{display:block;width:100%;height:auto;margin:0 auto 18px;max-width:900px;border-radius:6px;box-shadow:0 0 0 1px var(--line);background:#fff}
+.pdf .pg{min-height:200px;max-width:900px;margin:0 auto}
+footer{color:var(--mut);border-top:1px solid var(--line);padding-block:28px 40px;font-size:14px}footer p{margin:0 0 8px;max-width:88ch}footer b{font-weight:500;color:var(--ink)}
+@media(max-width:860px){.topo .lin{flex-wrap:wrap;gap:12px}.marca{margin-right:auto}.busca{order:3;flex:1 0 100%;max-width:none}.abs{width:100%;margin-top:14px;border-radius:24px}.abs{display:grid;grid-template-columns:auto 1fr 1fr}.abs a{padding:8px 10px;font-size:14px;border-radius:19px}.abs a:first-child{min-width:max-content}
+.sec{grid-template-columns:minmax(0,1fr);gap:26px;margin-top:16px}.sub{position:static;display:flex;gap:6px;overflow-x:auto;margin-inline:-20px;padding:3px 20px;scrollbar-width:none}.sub a{flex:none;background:var(--soft);border-radius:22px;padding:8px 16px 8px 12px;gap:8px}.sub a span{margin-left:2px}
+.linha{padding:22px 20px;margin-bottom:34px}.ler{grid-template-columns:minmax(0,1fr);gap:10px}.lado{position:static;max-height:none}.lado .idx{max-height:46vh;overflow:auto}.filtros{grid-template-columns:1fr 1fr}html{scroll-padding-top:20px}.lt{position:static}}
+@media(max-width:560px){.topo{padding-top:10px}.lin nav{gap:0}.lin nav a{padding:12px}.lin nav a span{display:none}.topo .lin{gap:4px 8px}.marca{font-size:16px}.lt .b{padding-inline:14px}.lt .b.i{padding:8px}.lt .b.p{flex:1 0 auto}.cal{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:22px}.cal div{padding:0 0 0 34px}.cal div::before,.cal div:last-child::before{top:10px;bottom:-22px;left:9px;right:auto;width:2px;height:auto}.cal div:last-child::before{display:none}.cal div::after{top:5px;left:4px}.cal .on::after{left:0;top:1px}
+.doc{grid-template-columns:minmax(0,1fr) auto;gap:0 8px}.ic{display:none}.doc .bts{flex-direction:column;gap:0}.doc .b.d span{display:none}.cab select{width:100%}.lt .lin>:first-child{flex:1 0 100%;justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header class="topo w" id="topo"><div class="lin"><a class="marca" href="#inicio">Painel da reforma tributária</a><div class="busca"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="q" aria-label="Buscar norma, número ou assunto" placeholder="Buscar norma, número ou assunto" autocomplete="off"></div><nav aria-label="Atalhos"><a href="#favoritos" aria-label="Favoritos"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.700l5.9-.8z"/></svg><span>Favoritos</span></a><button id="modo" aria-label="Mudar para o modo escuro"></button></nav></div>
+
+<nav class="abs" id="abs" aria-label="Seções"></nav></header>
+<main id="m"><p class="w">Carregando a biblioteca…</p></main>
+<footer class="w"><p><b>Para conferir novidades:</b> <a target="_blank" rel="noopener" href="https://www.cgibs.gov.br/atos-conjuntos">Atos conjuntos</a>, <a target="_blank" rel="noopener" href="https://www.cgibs.gov.br/atos-tecnicos-conjuntos">atos técnicos conjuntos</a>, <a target="_blank" rel="noopener" href="https://www.cgibs.gov.br/portarias-conjuntas">portarias conjuntas</a> e <a target="_blank" rel="noopener" href="https://www.cgibs.gov.br/resolucoes">resoluções</a> do Comitê Gestor do IBS; <a target="_blank" rel="noopener" href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias">notícias da reforma na Receita Federal</a> e <a target="_blank" rel="noopener" href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo">manuais</a>; <a target="_blank" rel="noopener" href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=">notas técnicas</a> e <a target="_blank" rel="noopener" href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXzemuyNHW4%3D">informes técnicos</a> da NF-e.</p><p>Conferido em <span id="conf"></span>. O Claude confere as fontes uma vez por dia e inclui o que encontra. O painel traz uma seleção, não a lista completa dos atos.</p><p>Os resumos foram escritos pelo Claude para ajudar a localizar o material. O texto exibido aqui foi copiado das fontes oficiais. Para decidir, confira a publicação oficial. Os favoritos ficam guardados só neste navegador.</p></footer>
+<script src="docs.js"></script>
+<script>
+{
+const D=window.DOCS,$=i=>document.getElementById(i),M=$('m'),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),dt=d=>d.split('-').reverse().join('/');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/(\d)\.(?=\d{3})/g,'$1');
+$('conf').textContent=dt(window.CONFERIDO);
+const IC={todos:'<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>',base:'<path d="M4 10 12 4l8 6zM6 10v7m4-7v7m4-7v7m4-7v7M4 20h16"/>',aliquotas:'<path d="M18 6 6 18"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/>',pagamento:'<rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.500h18M7 15h3"/>',split:'<path d="M12 21v-7L5 7m7 7 7-7M5 11.500V7h4.500M14.5 7H19v4.5"/>',documentos:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6m-6 4h4"/>',simples:'<path d="M4 9.5 5.5 4h13L20 9.500a2.7 2.7 0 0 1-5.3 0 2.7 2.7 0 0 1-5.4 0 2.7 2.7 0 0 1-5.3 0zM5.5 12.500V20h13v-7.500M10 20v-4.500h4V20"/>',importacao:'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.500c5 5 5 12 0 17-5-5-5-12 0-17z"/>',imoveis:'<path d="m3.5 11 8.5-7 8.5 7M6 9.500V20h12V9.500M10 20v-5.500h4V20"/>',financeiro:'<path d="M4 4v16h16M8 14.500l3.5-4 3 2.500L20 7"/>',setores:'<path d="M3 6h11v10.500H3zM14 10h4l3 3.500v3h-7"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/>',cidadao:'<path d="M12 20S4 15 4 9.300A4.2 4.2 0 0 1 12 7.500a4.2 4.2 0 0 1 8 1.800C20 15 12 20 12 20z"/>',nfe:'<path d="M6 3.500V21l2.5-1.700L12 21l3.5-1.700L18 21V3.500l-2.5 1.500L12 3.5 8.5 5zM9.5 10h5m-5 4h5"/>',nfse:'<rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.500V5h6v2.500M3.5 12.500h17M12 11.500v2"/>',dere:'<rect x="5" y="5" width="14" height="16" rx="2"/><path d="M9 5V3h6v2M9 11h6m-6 4h6"/>',is:'<path d="M12 3c1 4 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.5 1.5-4 2.5-5 .3 1.5 1 2.3 2 2.500C11 8.5 10.5 6 12 3z"/>',tab:'<rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M3.5 10h17M9.5 10v9"/>',guias:'<path d="M12 6.500C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.500V5c-3-.5-6 0-8 1.500zm0 0v13"/>',plataforma:'<rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8.5 20h7M12 16.500V20"/>',especificos:'<circle cx="9" cy="8.5" r="3.5"/><path d="M3 19.500c0-3.5 2.5-5.5 6-5.500s6 2 6 5.500M16 5.300a3.5 3.5 0 0 1 0 6.400M18 14.500c2 .8 3 2.5 3 5"/>',baixar:'<path d="M12 4v11m-4.5-4 4.5 4.5 4.5-4.500M5 20h14"/>',sol:'<circle cx="12" cy="12" r="4"/><path d="M12 3v1.500M12 19.500V21M3 12h1.500M19.500 12H21M5.600 5.600l1.100 1.100M17.300 17.300l1.100 1.100M5.600 18.400l1.100-1.100M17.300 6.700l1.100-1.100"/>',lua:'<path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/>',estrela:'<path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.900L3.5 9.700l5.9-.8z"/>'};IC.outros=IC.setores;IC.imp=IC.importacao;
+const ico=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+const S=(id,n,r)=>({id,n,r});
+const A=[
+{id:'regulamentos',k:'r',n:'Regulamentos',d:'As regras',r:'Da Constituição aos atos conjuntos, na ordem da hierarquia.',o:[
+S('base','Base da reforma','Constituição, leis gerais, regulamentos e calendário.'),S('aliquotas','Alíquotas e Imposto Seletivo','Quanto se paga, reduções e o imposto sobre produtos prejudiciais.'),S('pagamento','Pagamento e créditos','Prazos, apuração, compensação e crédito presumido.'),S('split','Split payment','Recolhimento no momento do pagamento.'),S('documentos','Obrigações e documentos fiscais','Quem emite, quando e quais documentos.'),S('simples','Simples Nacional e cadastro','Opção para 2027, regime regular, CNPJ e dispensas.'),S('importacao','Importação e exportação','Remessas, drawback, Reporto e base de cálculo.'),S('imoveis','Imóveis','Redutor de ajuste, valor de mercado e incorporação.'),S('financeiro','Serviços financeiros','Margens, seguros e regimes do setor.'),S('setores','Agro, transporte e Zona Franca','Regras próprias de cada setor.'),S('cidadao','Cashback e conformidade','Devolução a famílias e programa de conformidade.')]},
+{id:'notas',k:'n',n:'Notas Técnicas e Informes',d:'Como aplicar',r:'A parte operacional: leiautes, regras de validação, tabelas e os atos que aprovam essa documentação.',o:[
+S('nfe','NF-e e NFC-e','Campos, validações, eventos e DANFE.'),S('nfse','NFS-e','Nota fiscal de serviço de padrão nacional.'),S('outros','CT-e, BP-e, energia, água, gás e telecom','Transporte, passagens e contas de consumo.'),S('dere','DeRE','Declaração de Regimes Específicos.'),S('split','Split payment','Vínculo com o pagamento, manuais e integração.'),S('simples','Simples Nacional','Campos e eventos para optantes.'),S('is','Imposto Seletivo','Campos, validações e classificação.'),S('tab','Tabelas e alíquotas','cClassTrib, CST e alíquotas nos documentos.'),S('imp','Duimp e remessas','Leiautes das declarações de importação.'),S('imoveis','Imóveis','NF-e ABI e operações com imóveis na NFS-e.')]},
+{id:'manuais',k:'m',n:'Manuais e Comunicados',d:'Para entender',r:'Guias, manuais e avisos dos órgãos. Orientam, mas não criam regra.',o:[
+S('guias','Guias gerais','Cartilha, glossário e notícia do adiamento.'),S('plataforma','Plataforma e pagamento','Serviços, split payment e prazos.'),S('especificos','Assuntos específicos','Cooperativas, cashback e Zona Franca.')]}];
+const aba=x=>A.find(a=>a.k===x.ab),sb=(a,i)=>a.o.find(t=>t.id===i),cx=x=>sb(aba(x),x.o[0]);
+const SIT={p:'Publicado',a:'Alterado depois',t:'Em tramitação',x:'Há versão mais nova',o:'Orientação',j:'Já produz efeitos'};
+const TIPOS=['Emenda constitucional','Lei complementar','Lei ordinária','Medida provisória','Decisão judicial','Resolução do Senado','Decreto','Resolução do Comitê Gestor','Portaria conjunta','Ato conjunto','Instrução normativa','Resolução do Simples Nacional','Ato técnico conjunto','Nota ou informe técnico','Manual ou cartilha','Comunicado','Projeto de lei'];
+const PL=['Emendas constitucionais','Leis complementares','Leis ordinárias','Medidas provisórias','Decisões judiciais','Resoluções do Senado','Decretos','Resoluções do Comitê Gestor','Portarias conjuntas','Atos conjuntos','Instruções normativas','Resoluções do Simples Nacional','Atos técnicos que aprovam a documentação','Notas técnicas','Manuais e cartilhas','Comunicados','Projetos em andamento','Informes técnicos'],ORD=[0,1,2,3,5,6,7,8,9,10,11,4,13,17,14,12,15,16],kt=x=>x.id.startsWith('informe-')?17:x.k;
+const AP={0:'ec',1:'lc',3:'mp',10:'in',12:'atc',16:'plp'};
+for(const x of D)x.b=norm([x.t,x.r,x.n,TIPOS[x.k],AP[x.k]||'',x.te.join(' '),x.o.map(o=>sb(aba(x),o).n).join(' '),aba(x).n,x.tr.join(' ')].join(' '));
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch{return null}};
+const fav=new Set(ls('prt-fav2')||(ls('prt-fav')||[]).map(t=>D.find(x=>x.t===t||(x.id==='resolucao-cgsn-190-2026'&&t.startsWith('Resoluções CGSN')))?.id).filter(Boolean));
+let F=ls('prt-f2')||{},limpa=0,down=null;
+// Quem abre pelo link público não tem o botão de salvar do aplicativo: nesse caso, o botão vira um link que abre o PDF.
+let semDown=true;const lkPdf=x=>/^https:.*\.pdf($|\/)/i.test(x.u)&&!x.cp?x.u:x.pdf;
+function trocaPdf(){semDown=true;document.querySelectorAll('button[data-pdf]').forEach(b=>{const x=D.find(x=>x.id===b.dataset.pdf),t=document.createElement('template');t.innerHTML=btPdf(x,b.className.replace(/^b d ?/,''));b.replaceWith(t.content)})}
+window.claude?.use?.('downloads').then(d=>{down=d;if(!d)trocaPdf()}).catch(()=>{});
+const casa=(b,w)=>/^\d+$/.test(w)?new RegExp('(^|\\D)'+w+'(\\D|$)').test(b):w.length<4?new RegExp('(^|[^a-z0-9])'+w.replace(/[^a-z0-9]/g,'\\$&')).test(b):b.includes(w);
+const rec=(a,b)=>b.d.localeCompare(a.d)||a.k-b.k;
+const btFav=x=>`<button class="b i" data-fav="${x.id}" aria-pressed="${fav.has(x.id)}" aria-label="Favoritar ${esc(x.t)}" title="Favoritar">${ico('estrela')}</button>`;
+const btPdf=(x,c='')=>x.pdf&&semDown?`<a class="b d ${c}" target="_blank" rel="noopener" href="${esc(x.pdf)}" download title="Baixar o PDF" aria-label="Baixar o PDF: ${esc(x.t)}">${ico('baixar')}<span>${c?(x.cp?'Baixar cópia em PDF':'Baixar PDF'):(x.cp?'Cópia':'PDF')}</span></a>`:x.pdf?`<button class="b d ${c}" data-pdf="${x.id}" title="${x.cp?'Baixar cópia em PDF':'Baixar PDF'}" aria-label="${x.cp?'Baixar cópia em PDF':'Baixar PDF'}: ${esc(x.t)}">${ico('baixar')}<span>${c?(x.cp?'Baixar cópia em PDF':'Baixar PDF'):(x.cp?'Cópia':'PDF')}</span></button>`:'';
+const tag=x=>x.s==='p'?'':`<span class="tag ${x.s}">${SIT[x.s]}</span>`;
+const linha=(x,t)=>`<article class="doc"><span class="ic">${ico((t?.id?t:cx(x)).id)}</span><div><h3><a href="#doc-${x.id}">${esc(x.t)}</a></h3><p>${esc(x.r)}</p><p class="meta">${tag(x)}<span class="meta">${dt(x.d)}</span></p></div><div class="bts">${btPdf(x)}${btFav(x)}</div></article>`;
+let ultima='regulamentos',antes='';
+function abasTopo(at){$('abs').innerHTML=A.map(a=>`<a href="#${a.id}"${a.id===at?' aria-current="page"':''}>${a.n}</a>`).join('')}
+function secao(a,t){
+ const T=D.filter(x=>x.ab===a.k),L=t?T.filter(x=>x.o.includes(t.id)):T;
+ const G=ORD.map(k=>[k,L.filter(x=>kt(x)===k).sort((p,q)=>k<8&&k!==4?p.d.localeCompare(q.d):q.d.localeCompare(p.d)||q.t.localeCompare(p.t,'pt',{numeric:true}))]).filter(g=>g[1].length);
+ const bl=(h,n,c,e,on)=>`<a href="#${h}"${on?' aria-current="page"':''}>${ico(e)}${n}<span>${c}</span></a>`;
+ M.innerHTML=`<div class="w sec"><nav class="sub" aria-label="Assuntos de ${a.n}">${bl(a.id,'Todos os assuntos',T.length,'todos',!t)}${a.o.map(o=>bl(a.id+'/'+o.id,o.n,T.filter(x=>x.o.includes(o.id)).length,o.id,t===o)).join('')}</nav>
+<div>${a.k==='r'&&!t?`<section class="linha"><h2>Cobrança adiada para 1º de março de 2027</h2><p>O STF homologou o acordo em 21/12/2026. A decisão já vale, mas o Plenário ainda precisa confirmá-la. <a href="#doc-${D.find(x=>x.k===4).id}">Ver a decisão</a></p><div class="cal">${[['Jan. e fev. de 2027','Testes continuam, com PIS, Cofins, IPI e IOF-Seguros mantidos'],['1º de março de 2027','Começa a cobrança: CBS de 10,4% e IBS de 0,1%'],['2029','Começa a transição do ICMS e do ISS para o IBS'],['2033','Sistema novo completo']].map(([p,q],i)=>`<div${i===1?' class="on"':''}><b>${p}</b>${q}</div>`).join('')}</div></section>`:''}
+<div class="cab" id="lista"><div><h1>${t?t.n:a.n}</h1><p>${t?t.r:a.r}</p></div>${G.length>2?`<select id="irt" aria-label="Ir para um tipo de documento"><option value="">Ir para um tipo</option>${G.map(([k,l])=>`<option value="t${k}">${PL[k]} (${l.length})</option>`).join('')}</select>`:''}</div>
+${G.map(([k,l])=>`<section class="grupo"><h2 id="t${k}">${PL[k]}<small>${l.length}</small></h2>${l.map(x=>linha(x,t)).join('')}</section>`).join('')}
+</div></div>`;
+ M.querySelector('.sub [aria-current]').scrollIntoView({block:'nearest',inline:'center'});
+ if($('irt'))$('irt').onchange=e=>{const v=$(e.target.value);e.target.value='';v?.scrollIntoView()}}
+function todos(sofav){
+ const q=norm($('q').value).split(/\s+/).filter(Boolean),un=c=>[...new Set(D.flatMap(x=>x[c]))].sort((a,b)=>a.localeCompare(b,'pt')).map(v=>[v,v]);
+ const op=(id,l,o)=>`<label for="${id}">${l}<select id="${id}"><option value="">Todos</option>${o.map(([v,n])=>`<option value="${v}"${F[id]===String(v)?' selected':''}>${esc(n)}</option>`).join('')}</select></label>`;
+ M.innerHTML=`<div class="w"><div class="filtros">${op('ab','Aba',A.map(a=>[a.k,a.n]))}${op('k','Tipo',TIPOS.map((t,i)=>[i,t]))}${op('tr','Tributo',un('tr'))}${op('s','Situação',Object.entries(SIT))}</div><div id="res" aria-live="polite"></div></div>`;
+ const vai=()=>{const L=D.filter(x=>q.every(w=>casa(x.b,w))&&(!F.ab||x.ab===F.ab)&&(!F.k||x.k==F.k)&&(!F.tr||x.tr.includes(F.tr))&&(!F.s||x.s===F.s)&&(!sofav||fav.has(x.id)));
+ const nt=x=>q.filter(w=>casa(norm(x.t),w)).length,tem=F.ab||F.k||F.tr||F.s;
+ const corpo=A.map(a=>{const l=L.filter(x=>x.ab===a.k).sort((a,b)=>nt(b)-nt(a)||ORD.indexOf(kt(a))-ORD.indexOf(kt(b))||rec(a,b));return l.length?`<section class="grupo"><h2>${a.n} <small>${l.length}</small></h2>${l.map(x=>linha(x)).join('')}</section>`:''}).join('');
+ $('res').innerHTML=`<p><b>${L.length===1?'1 documento':L.length+' documentos'}</b>${sofav?' nos favoritos':''} ${tem||q.length?'<button class="b i" id="limpar" style="padding-inline:14px">Limpar busca e filtros</button>':''}</p>`+(corpo||`<p>${sofav&&!tem&&!q.length?'Toque na estrela de um documento para guardá-lo aqui.':'Nada encontrado. Tente outra palavra ou limpe os filtros.'}</p>`)};
+ for(const id of['ab','k','tr','s'])$(id).onchange=e=>{F[id]=e.target.value;ls('prt-f2',F);vai()};
+ vai()}
+let atual=0;
+async function leitor(x){
+ const eu=++atual,a=aba(x),[va,vo]=ultima.split('/'),t=va===a.id&&vo?sb(a,vo):null,vb=va==='favoritos'||va==='busca';
+ M.innerHTML=`<div class="lt w"><div class="lin"><a class="b" href="#${vb?ultima:a.id+(t?'/'+t.id:'')}">← ${va==='favoritos'?'Favoritos':va==='busca'?'Busca':t?t.n:a.n}</a>${x.txt?'<button class="b i" id="menos" aria-label="Diminuir letra">A−</button><button class="b i" id="mais" aria-label="Aumentar letra">A+</button>':''}${btFav(x)}<a class="b" target="_blank" rel="noopener" href="${esc(x.u)}">Site oficial</a>${btPdf(x,'p')}</div></div>
+<div class="w"><div class="lh"><p class="meta" style="margin:0 0 6px">${tag(x)}${dt(x.d)} · ${TIPOS[x.k]} · ${esc(x.tr.join(', '))}</p><h1>${esc(x.t)}</h1><p>${esc(x.r)}</p>${x.n?`<p class="nota">${esc(x.n)}</p>`:''}${x.j?'<p class="nota q">Traz datas de janeiro ou fevereiro de 2027. Confira com o adiamento para 1º/3/2027. A marcação é do painel, não do órgão.</p>':''}${x.pn?`<p class="meta">${esc(x.pn)}</p>`:''}</div>
+${x.txt&&x.pdf?'<div class="abas" role="tablist"><button role="tab" id="ab-t" aria-selected="true">Texto</button><button role="tab" id="ab-p" aria-selected="false">Páginas do PDF</button></div>':''}<div id="area">${x.txt||x.pdf?'<p>Abrindo o documento…</p>':'<p class="nota">Este documento ainda não está disponível para leitura aqui. Use o botão Site oficial.</p>'}</div></div>`;
+ const abas=v=>{$('ab-t')?.setAttribute('aria-selected',v==='t');$('ab-p')?.setAttribute('aria-selected',v==='p')};
+ const texto=async()=>{abas('t');try{const r=await fetch(`t/${x.id}.json`);if(!r.ok)throw 0;const B=await r.json();if(eu===atual)montar(B)}catch{if(eu===atual)$('area').innerHTML='<p class="nota">Não consegui abrir o texto agora. Recarregue a página ou use o botão Site oficial.</p>'}};
+ const paginas=p=>{abas('p');verPdf(x,eu,+p||1)};$('area').addEventListener('click',e=>{const b=e.target.closest('[data-pag]');if(b)paginas(b.dataset.pag)});
+ if($('ab-t')){$('ab-t').onclick=texto;$('ab-p').onclick=()=>paginas()}
+ if(x.txt)texto();else if(x.pdf)paginas();
+ let z=ls('prt-z')||17;const ap=()=>{M.style.setProperty('--z',z+'px');ls('prt-z',z)};ap();
+ if($('mais')){$('mais').onclick=()=>{z=Math.min(26,z+2);ap()};$('menos').onclick=()=>{z=Math.max(14,z-2);ap()}}
+}
+// bloco: [tipo, texto]; h1-h3 título, a artigo, p parágrafo, l alínea, r tabela, s revogado
+function montar(B){
+ const H=[];let html='',n=0,id=0;
+ for(const [k,s,pg] of B){if(n%40===0)html+=(n?'</div>':'')+'<div class="bl">';n++;const e=esc(s);
+  if(k[0]==='h'){H.push([k[1],s,++id]);html+=`<h2 id="s${id}">${e}</h2>`}
+  else if(k==='x'){H.push(['1',s,++id]);html+=`<h2 id="s${id}">${e}</h2><p class="anx"><button class="b" data-pag="${pg}">Ver a tabela na página ${pg} do PDF</button></p>`}
+  else if(k==='a'){const m=s.match(/^Art\.?\s*(\d+(?:\.\d{3})?)\s*[ºo°]?\s*(-[A-Z]+)?\.?/);const a=m?(m[1].replace('.','')+(m[2]||'')).toLowerCase():'';html+=`<p data-a="${a}"><span class="art">${m?esc(m[0]):''}</span>${m?esc(s.slice(m[0].length)):e}</p>`}
+  else html+=k==='s'?`<p><s>${e}</s></p>`:`<p${k==='l'?' class="al"':k==='r'?' class="tb"':''}>${e}</p>`}
+ const temA=B.some(b=>b[0]==='a');
+ $('area').innerHTML=`<div class="ler"><aside class="lado"><form id="fp"><input type="search" id="nt" aria-label="Buscar neste texto" placeholder="Buscar neste texto"><button class="b i" aria-label="Próximo resultado">↓</button></form>${temA?'<form id="fa"><input id="na" inputmode="text" aria-label="Ir para o artigo" placeholder="Ir para o artigo nº"><button class="b i">Ir</button></form>':''}<output id="or" aria-live="polite"></output>${H.length?`<details ${innerWidth>860?'open':''}><summary>Sumário</summary><div class="idx">${H.map(([l,s,i])=>`<a class="n${l}" href="#" data-s="s${i}">${esc(s.length>90?s.slice(0,88)+'…':s)}</a>`).join('')}</div></details>`:''}</aside><div class="txt" id="txt">${html}</div></div>`;
+ const irA=e=>{e.scrollIntoView({block:'start'});requestAnimationFrame(()=>e.scrollIntoView({block:'start'}))};
+ $('area').onclick=e=>{const a=e.target.closest('[data-s]');if(a){e.preventDefault();irA($(a.dataset.s))}};
+ if(temA)$('fa').onsubmit=e=>{e.preventDefault();const v=$('na').value.toLowerCase().replace(/art(igo)?\.?/,'').replace(/[\s.ºo°]/g,'');const p=[...document.querySelectorAll('#txt [data-a]')].filter(p=>p.dataset.a===v);const alvo=p.find(p=>!p.querySelector('s'));$('or').textContent=alvo?`Art. ${v.toUpperCase()}${p.length>1?`: ${p.length} trechos com esse número, este é o primeiro`:''}`:'Artigo não encontrado neste texto.';if(alvo)irA(alvo)};
+ let ult='',ac=[],pos=-1;const ps=[...document.querySelectorAll('#txt p,#txt h2')],nx=ps.map(p=>norm(p.textContent));
+ $('fp').onsubmit=e=>{e.preventDefault();const v=norm($('nt').value.trim());document.querySelectorAll('#txt mark').forEach(m=>{const p=m.parentNode;m.replaceWith(m.textContent);p.normalize()});
+  if(!v){$('or').textContent='';ult='';return}
+  if(v!==ult){ult=v;ac=ps.filter((p,i)=>nx[i].includes(v));pos=-1}
+  if(!ac.length){$('or').textContent='Nenhum resultado neste texto.';return}
+  pos=(pos+1)%ac.length;$('or').textContent=`Trecho ${pos+1} de ${ac.length}`;marcar(ac[pos],$('nt').value.trim());irA(ac[pos])};
+}
+function marcar(p,v){const alvo=v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),w=document.createTreeWalker(p,4),ns=[];while(w.nextNode())ns.push(w.currentNode);
+ for(const n of ns){const s=n.data,b=[...s].map(c=>c.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()||c).join('');const i=b.indexOf(alvo);if(i<0||b.length!==s.length)continue;const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+v.length);const m=document.createElement('mark');m.className='on';r.surroundContents(m)}}
+const carrega=s=>new Promise((ok,er)=>{const e=document.createElement('script');e.src=s;e.onload=ok;e.onerror=er;document.head.append(e)});
+async function verPdf(x,eu,ir=1){const A=$('area');A.innerHTML='<p>Abrindo o PDF…</p>';
+ try{if(!window.pdfjsLib){await carrega('lib/pdf.min.js');pdfjsLib.GlobalWorkerOptions.workerSrc='lib/pdf.worker.min.js'}
+ const bf=await(await fetch(x.pdf)).arrayBuffer(),d=await pdfjsLib.getDocument({data:bf,isEvalSupported:false}).promise;if(eu!==atual)return;
+ const p1=(await d.getPage(1)).getViewport({scale:1});A.innerHTML=`<div class="pdf"><p class="meta">${d.numPages===1?'1 página':d.numPages+' páginas'}</p>${Array.from({length:d.numPages},(_,i)=>`<div class="pg" data-p="${i+1}" style="aspect-ratio:${p1.width}/${p1.height}"></div>`).join('')}</div>`;
+ const io=new IntersectionObserver(es=>es.forEach(async e=>{const c=e.target;if(!e.isIntersecting){return}if(c.firstChild||c.dataset.o)return;c.dataset.o=1;const pg=await d.getPage(+c.dataset.p),v=pg.getViewport({scale:Math.min(2,(c.clientWidth/pg.getViewport({scale:1}).width)*Math.min(2,devicePixelRatio||1))}),k=document.createElement('canvas');k.width=v.width;k.height=v.height;k.setAttribute('role','img');k.setAttribute('aria-label','Página '+c.dataset.p);await pg.render({canvasContext:k.getContext('2d'),viewport:v}).promise;c.style.aspectRatio='auto';c.replaceChildren(k)}),{rootMargin:'900px'});
+ const alvo=A.querySelector(`[data-p="${ir}"]`);if(ir>1)alvo?.scrollIntoView();A.querySelectorAll('.pg').forEach(p=>io.observe(p))}catch(e){console.warn(e);if(eu===atual)A.innerHTML='<p class="nota">Não consegui mostrar o PDF aqui. Use Baixar PDF ou Site oficial.</p>'}}
+async function baixar(b,x){const e=b.querySelector('span'),o=e.textContent,vt=t=>{e.textContent=t;setTimeout(()=>{e.textContent=o;b.disabled=false},2600)};b.disabled=true;e.textContent='Preparando…';
+ try{const r=await fetch(x.pdf);if(!r.ok)throw{};const bl=await r.blob();if(!down)down=await Promise.race([window.claude?.use?.('downloads'),new Promise(k=>setTimeout(k,5000))]);if(!down){trocaPdf();return}await down.save({filename:x.id+'.pdf',data:bl});vt('PDF enviado')}
+ catch(er){vt(er?.code==='declined'?'Cancelado':er?.code==='rate_limited'?'Tente de novo':'Use Site oficial')}}
+function rota(){let h=decodeURIComponent(location.hash.slice(1));atual++;let m;
+ if(h.startsWith('doc-')&&(m=D.find(x=>x.id===h.slice(4)))){abasTopo(aba(m).id);leitor(m);return}
+ const v={inicio:'regulamentos',todos:'busca','':'regulamentos'}[h]??h.replace(/^tema-/,'regulamentos/'),[i,o]=v.split('/'),a=A.find(a=>a.id===i);
+ document.querySelector('.lin nav a').toggleAttribute('aria-current',i==='favoritos');
+ if(i==='busca'||i==='favoritos'){ultima=i;abasTopo();todos(i==='favoritos');return}
+ const s=a||A[0],t=a&&o?sb(a,o):null;ultima=s.id+(t?'/'+t.id:'');abasTopo(s.id);secao(s,t)}
+addEventListener('hashchange',()=>{const h=location.hash;if(!/^#(busca|favoritos|doc-)/.test(h))$('q').value='';const mesma=antes.split('/')[0]===h.split('/')[0]&&h.includes('/');antes=h;rota();
+ scrollTo(0,0)});
+$('q').addEventListener('input',()=>{if(!/^#(busca|favoritos)$/.test(location.hash)){history.replaceState(null,'','#busca');antes='#busca'}rota()});
+M.addEventListener('click',e=>{const f=e.target.closest('[data-fav]'),p=e.target.closest('[data-pdf]');
+ if(f){const i=f.dataset.fav;fav.has(i)?fav.delete(i):fav.add(i);ls('prt-fav2',[...fav]);document.querySelectorAll(`[data-fav="${i}"]`).forEach(b=>{b.setAttribute('aria-pressed',fav.has(i));})}
+  if(p)baixar(p,D.find(x=>x.id===p.dataset.pdf));
+ if(e.target.id==='limpar'){F={};ls('prt-f2',F);$('q').value='';rota()}});
+const raiz=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)'),escuro=()=>{const m=raiz.dataset.modo||raiz.dataset.theme;return m==='dark'||(m!=='light'&&mq.matches)};
+const pintaModo=()=>{const e=escuro(),t=e?'Mudar para o modo claro':'Mudar para o modo escuro',b=$('modo');b.innerHTML=ico(e?'sol':'lua');b.title=t;b.setAttribute('aria-label',t)};
+$('modo').onclick=()=>{raiz.dataset.modo=escuro()?'light':'dark';try{localStorage.setItem('prt-modo',raiz.dataset.modo)}catch{}pintaModo()};
+mq.addEventListener('change',pintaModo);const obsModo=new MutationObserver(pintaModo);obsModo.observe(raiz,{attributes:true,attributeFilter:['data-theme']});pintaModo();
+antes=location.hash;rota();
+}
+</script></body></html>
